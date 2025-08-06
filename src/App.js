@@ -1,15 +1,18 @@
-import React from 'react';
-import Header from './Header';
-import UserCard from './UserCard';
-import Counter from './Counter'; // 👈 import it
+import './App.css';
+import Header from './components/Header';
+import About from './components/About';
+import Skills from './components/Skills';
+import Contact from './components/Contact';
 
 function App() {
+  const skillsList = ["React", "JavaScript", "CSS", "HTML"];
+
   return (
     <div className="App">
-      <Header />
-      <UserCard name="Simrah Tariq" role="Volunteer" />
-      <UserCard name="Sarah" role="React Developer" />
-      <Counter /> {/* 👈 render the counter */}
+      <Header name="Simrah Tariq" />
+      <About bio="I am a front end developer." />
+      <Skills skills={skillsList} />
+      <Contact />
     </div>
   );
 }
